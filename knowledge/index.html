@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><script>(function () {
+  const key = 'orbis:appearance:v1'
+  const root = document.documentElement
+  const normalize = (value) => value === 'light' || value === 'dark' ? value : 'system'
+  const read = (fallback = 'system') => {
+    try { return normalize(localStorage.getItem(key)) } catch { return fallback }
+  }
+  let mode = read()
+  let persisted = true
+  const media = window.matchMedia('(prefers-color-scheme: dark)')
+  const render = () => {
+    const theme = mode === 'system' ? (media.matches ? 'dark' : 'light') : mode
+    root.dataset.appearance = mode
+    root.dataset.theme = theme
+    root.style.colorScheme = theme
+    document.querySelectorAll('[data-appearance-select]').forEach((control) => { control.value = mode })
+    window.dispatchEvent(new CustomEvent('orbis:appearance', { detail: { mode, theme } }))
+  }
+  const set = (value) => {
+    mode = normalize(value)
+    try { localStorage.setItem(key, mode); persisted = true } catch { persisted = false }
+    document.querySelectorAll('[data-appearance-select]').forEach((control) => {
+      control.title = persisted ? '' : '此浏览器无法保存外观，当前页面仍可切换。'
+    })
+    render()
+  }
+  Object.assign(window, { orbisAppearance: { get: () => mode, set } })
+  render()
+  const controls = () => {
+    document.querySelectorAll('[data-appearance-control]').forEach((control) => { control.hidden = false })
+    document.querySelectorAll('[data-appearance-select]').forEach((control) => {
+      control.value = mode
+      control.addEventListener('change', () => set(control.value))
+    })
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', controls, { once: true })
+  else controls()
+  media.addEventListener('change', render)
+  window.addEventListener('storage', (event) => {
+    if (event.key === key || event.key === null) { mode = read(mode); persisted = true; render() }
+  })
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) { if (persisted) mode = read(mode); render() }
+  })
+})();</script><meta name="viewport" content="width=device-width"><meta name="description" content="Essays, briefs, slides, topics and durable knowledge."><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://xiaodaojiang.github.io/Orbis/knowledge/"><meta property="og:title" content="Knowledge"><meta property="og:description" content="Essays, briefs, slides, topics and durable knowledge."><meta property="og:url" content="https://raw.githack.com/XiaoDaoJiang/Orbis/preview-pr-107/knowledge/"><meta property="og:type" content="website"><meta property="og:image" content="https://raw.githack.com/XiaoDaoJiang/Orbis/preview-pr-107/social/orbis-default.png"><meta property="og:locale" content="zh-CN"><meta property="og:site_name" content="Orbis"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Knowledge"><meta name="twitter:description" content="Essays, briefs, slides, topics and durable knowledge."><meta name="twitter:image" content="https://raw.githack.com/XiaoDaoJiang/Orbis/preview-pr-107/social/orbis-default.png"><link rel="icon" href="/XiaoDaoJiang/Orbis/preview-pr-107/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Orbis RSS" href="/XiaoDaoJiang/Orbis/preview-pr-107/rss.xml"><title>Knowledge · Orbis</title><link rel="stylesheet" href="/XiaoDaoJiang/Orbis/preview-pr-107/_astro/BaseLayout.DdJZebv9.css"></head><body><a class="skip-link" href="#main-content">跳至主要内容</a><header class="site-header"><div class="brand-lockup"><a class="wordmark" href="/XiaoDaoJiang/Orbis/preview-pr-107/" aria-label="Orbis 首页">ORBIS<span class="wordmark-dot" aria-hidden="true">.</span></a><span class="brand-edition">轨道笔记<span>Orbital Notes</span></span></div><nav aria-label="主导航"><a href="/XiaoDaoJiang/Orbis/preview-pr-107/essays/">Essays</a><a href="/XiaoDaoJiang/Orbis/preview-pr-107/briefs/">Briefs</a><a href="/XiaoDaoJiang/Orbis/preview-pr-107/slides/">Slides</a><a href="/XiaoDaoJiang/Orbis/preview-pr-107/topics/">Topics</a><a href="/XiaoDaoJiang/Orbis/preview-pr-107/knowledge/" aria-current="page">Knowledge</a><a href="/XiaoDaoJiang/Orbis/preview-pr-107/archive/">Archive</a><a class="nav-rss" href="/XiaoDaoJiang/Orbis/preview-pr-107/rss.xml" aria-label="通过 RSS 订阅">RSS <span aria-hidden="true">↗</span></a></nav><label class="appearance-control" data-appearance-control hidden><span>外观</span><select data-appearance-select aria-label="外观"><option value="system">跟随设备</option><option value="light">浅色</option><option value="dark">深色</option></select></label><noscript><span class="appearance-fallback">外观跟随设备</span></noscript></header><main id="main-content" tabindex="-1"><div class="eyebrow">Durable knowledge</div><h1>Knowledge</h1><p class="lead">Long-lived conclusions with explicit editorial state, review health, and replacement history.</p><div class="pills" data-knowledge-lifecycle-summary data-current-count="0" data-attention-count="1" data-historical-count="0"><span class="pill">Current · 0</span><span class="pill">Attention · 1</span><span class="pill">Historical · 0</span></div><section data-knowledge-section="current"><h2>Current</h2><div class="grid"></div><p>No current Knowledge entries.</p></section><section data-knowledge-section="attention"><h2>Needs Review / Attention</h2><div class="grid"><a class="card" href="/XiaoDaoJiang/Orbis/preview-pr-107/knowledge/verification-loop/" data-knowledge-id="verification-loop" data-editorial-status="active" data-review-health="overdue"><small>active · overdue</small><h3>Verification Loop</h3><p>让 Agent 通过执行、观察、验证和修复证明任务完成的闭环模式。</p><p>Review: 2026-11-01</p></a></div></section><section data-knowledge-section="recently-updated"><h2>Recently Updated</h2><div class="grid"><a class="card" href="/XiaoDaoJiang/Orbis/preview-pr-107/knowledge/verification-loop/" data-knowledge-id="verification-loop" data-editorial-status="active" data-review-health="overdue"><small>Updated 2026-08-28</small><h3>Verification Loop</h3><p>让 Agent 通过执行、观察、验证和修复证明任务完成的闭环模式。</p></a></div></section><section data-knowledge-section="historical"><h2>Historical</h2><div class="grid"></div><p>No archived Knowledge entries.</p></section></main><footer><span><strong>ORBIS · 轨道笔记</strong><br>Signals, systems and durable knowledge.</span><div class="footer-links"><a href="/XiaoDaoJiang/Orbis/preview-pr-107/topics/">Topics</a><a href="/XiaoDaoJiang/Orbis/preview-pr-107/archive/">Archive</a><a href="/XiaoDaoJiang/Orbis/preview-pr-107/rss.xml">RSS</a></div></footer></body></html>

@@ -1,0 +1,1 @@
+import{R as e,V as t,b as n}from"./modules/shiki-CrnNhfgI.js";import{tt as r}from"./index-DcG1UunX.js";var i={class:`slidev-layout orbis-default`},a={__name:`orbis-default`,setup(a){let{$slidev:o,$nav:s,$clicksContext:c,$clicks:l,$page:u,$renderContext:d,$frontmatter:f}=r();return(r,a)=>(e(),n(`div`,i,[t(r.$slots,`default`)]))}};export{a as t};
