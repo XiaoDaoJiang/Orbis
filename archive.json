@@ -1,0 +1,570 @@
+{
+  "latest": "2026-12-10",
+  "issues": [
+    {
+      "date": "2026-12-10",
+      "title": "Agent Harness：减少流程负担，保留可验证边界",
+      "path": "2026/12/10/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Agent 工程：让上下文可迁移，让成果可度量",
+      "path": "2026/12/09/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Agent 工程：以任务成果定义模型、会话与授权边界",
+      "path": "2026/12/08/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Agent 工程：把形式化证明、业务红线与执行授权分开验收",
+      "path": "2026/12/07/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Agent 工程的持续执行与独立评估边界",
+      "path": "2026/12/06/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Agent 控制面：动态指令、模型路由与可验证执行",
+      "path": "2026/12/05/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Agent 长程执行：托管边界、任务委派与上下文预算",
+      "path": "2026/12/04/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Agent 生产化：模型经济性、运行授权与可验证触发",
+      "path": "2026/12/03/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Agent 工作台的五个边界：并行执行、环境、审查与知识索引",
+      "path": "2026/12/02/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Agent 工程的可验证闭环：观测、实验与数据边界",
+      "path": "2026/12/01/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Agent 的运行契约：任务恢复、能力授权与成本边界",
+      "path": "2026/11/30/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Agent 工程的可组合边界：身份、权限、会话与验收",
+      "path": "2026/11/29/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Agent 工程的效率边界：推理缓存、任务生命周期与权限治理",
+      "path": "2026/11/28/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Agent 工程走向可验证迁移、可交付产物与受控推理",
+      "path": "2026/11/27/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Agent 工程走向可恢复执行与重复可靠性",
+      "path": "2026/11/26/",
+      "topics": [
+        "mcp",
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Agent 执行闭环：把修复、授权、数据访问与验证拆开",
+      "path": "2026/11/25/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Agent 工程的双重门禁：能力跃迁与数据边界必须独立验证",
+      "path": "2026/11/24/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "title": "可信 Agent 需要可追溯的执行边界：推理路由、上下文分叉、形式化验证与交易授权",
+      "path": "2026/11/23/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Agent 能力进入分层验证期：循环推理、开放多模态、状态完整性与蒸馏防护",
+      "path": "2026/11/22/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "title": "Agent 规模化转向系统工程：按需工具、状态工作流、专用模型与人类验收",
+      "path": "2026/11/21/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Agent 工程闭环再升级：模型效率、权限沙箱、网页上下文与可验证交付",
+      "path": "2026/11/20/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Agent 生产化从更强模型走向分层运营：专业模型、弹性推理与授权治理",
+      "path": "2026/11/19/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "title": "从 Agent 代码验收到持续审计：可执行验证、攻击自动化与推理路由",
+      "path": "2026/11/18/",
+      "topics": [
+        "coding-agent",
+        "agent-harness",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Agent 模型选型走向可验证：MaaS 接口、开放 MoE 与科研证明",
+      "path": "2026/11/17/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Agent 生产化的下一道边界：无容器浏览器、持久状态与供应链安全",
+      "path": "2026/11/16/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "title": "Agent 运行时的可组合时代：工具 API、脚本编排与安全契约",
+      "path": "2026/11/15/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Agent 生产系统的五个新变量：高效执行、原生 UI、指令隔离与动态推理",
+      "path": "2026/11/14/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Agent 控制面正在分层：闭集决策、浏览器授权、沙箱与可信执行",
+      "path": "2026/11/13/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "title": "并行 Agent 的可信交付：Swarm、私网授权、沙箱与可验证评测",
+      "path": "2026/11/12/",
+      "topics": [
+        "agent-harness",
+        "mcp",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Agent 规模化的五道边界：轻量模型、算力调度、熔断与数据隔离",
+      "path": "2026/11/11/",
+      "topics": [
+        "agent-harness",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "title": "AI Agent 进入工程闭环：强模型分级、可插拔 Harness 与真实世界验收",
+      "path": "2026/11/10/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Computer-Use Agent 走向真实工作区：浏览器授权、后台执行与可信评测",
+      "path": "2026/11/09/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "title": "Agent 工作台走向持续协作：可纠错记忆、并行调度与证据验证",
+      "path": "2026/11/08/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "title": "Agent 进入受控执行时代：安全专模、托管 Harness 与可验证评测",
+      "path": "2026/11/07/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Agent 工程进入效率、可复现训练与可信交付的协同竞争",
+      "path": "2026/11/06/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Agent 基础设施正转向可验证推理、轻量上下文与受控执行",
+      "path": "2026/11/05/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Agent 进入可验证执行阶段：推理证明、身份委派、运行时安全与真实任务评测补齐信任链",
+      "path": "2026/11/04/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "title": "Agent 工程正从任务成功转向可交付、可隔离、可跨语言验证",
+      "path": "2026/10/28/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "title": "Agent 工程的瓶颈正在外移：压缩无效推理、保留输入结构、识别说话者并用领域 Rubric 约束输出",
+      "path": "2026/09/25/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Agent 工程进入运行经济学阶段：任务成本、缓存、异步调度、兼容层与外部审查成为控制面",
+      "path": "2026/09/24/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Agent 系统正在变成闭环工程：训练、Harness、评测、工作台与领域审查开始各自成层",
+      "path": "2026/09/23/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Agent 栈正在走向声明式控制面：运行时、长任务、专业模型与可靠输入被拆成独立层",
+      "path": "2026/09/22/",
+      "topics": [
+        "agent-harness",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "title": "Agent 执行栈正在分出快慢路径：专用决策器、真实任务评测与并发 Runtime 同时成熟",
+      "path": "2026/09/21/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-20",
+      "title": "Coding Agent 栈正在模块化：Harness、项目指令、授权、评测与本地 Runtime 开始分层",
+      "path": "2026/09/20/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-09-19",
+      "title": "Agent 控制面正在扩张：编排、检索、权限、反馈与评测都开始显式化",
+      "path": "2026/09/19/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "title": "Agent 的长期状态正在变成一等工件，Memory、Thread 与安全事件都需要可检查",
+      "path": "2026/09/18/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "title": "Agent Runtime 开始分成多速执行栈，持续对话、深思考与快决策各自独立",
+      "path": "2026/09/17/",
+      "topics": [
+        "agent-harness"
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Agent 生产化进入第二阶段，CI、权限与成本控制面开始重构",
+      "path": "2026/09/16/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "title": "科学模型开始原生携带 Agent Runtime，Intern-S2 把长程任务与专用模态合进开放栈",
+      "path": "2026/09/15/",
+      "topics": [
+        "agent-harness"
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "title": "Agent 工具开始解绑模型账单，路由与生命周期成为新的控制面",
+      "path": "2026/09/14/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-13",
+      "title": "Agent 配置进入可测试时代，运行时漂移必须纳入回归门禁",
+      "path": "2026/09/13/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "title": "Agent 控制面继续下沉，安全、数据与推理基础设施成为新边界",
+      "path": "2026/09/12/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "title": "Agent 进入分层运行栈，Harness 与协调器正在成为独立产品层",
+      "path": "2026/09/11/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "title": "Agent 进入高副作用闭环，控制平面开始脱离模型",
+      "path": "2026/09/09/",
+      "topics": [
+        "agent-harness",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "title": "Agent 的瓶颈正在从模型能力转向 Harness 吞吐与运行契约",
+      "path": "2026/09/08/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "title": "Agent 的新边界正在变成显式策略层",
+      "path": "2026/09/07/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-09-06",
+      "title": "Agent 进入生产后，Memory、执行与协议生命周期都必须被显式治理",
+      "path": "2026/09/06/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-09-05",
+      "title": "Agent 正在进入生命周期治理阶段：Memory、控制面与确定性执行成为新的可靠性边界",
+      "path": "2026/09/05/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "title": "Agent 能力上升后，运行时边界正在从调用工具转向治理与可中断执行",
+      "path": "2026/09/04/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "title": "Harness 正在成为模型之外的能力层",
+      "path": "2026/08/28/",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "mcp"
+      ]
+    }
+  ]
+}
